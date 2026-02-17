@@ -1,0 +1,7 @@
+# Binaries
+*.exe
+openrouter-provider
+
+# IDE
+.idea/
+.vscode/
